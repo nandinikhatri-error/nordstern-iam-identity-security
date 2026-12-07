@@ -1,0 +1,21 @@
+NORDSTERN GMBH
+IAM ACCESS POLICY
+
+1. IT
+   Access: IT systems and technical infrastructure.
+
+2. PERSONAL
+   Access: Employee records and HR documents.
+
+3. FINANZEN
+   Access: Financial records and reports.
+
+4. BETRIEB
+   Access: Operational documents and systems.
+
+SECURITY RULES
+
+- Employees receive access based on their roles.
+- Users must not access unrelated department data.
+- Access must be reviewed regularly.
+- Inactive employees must have access revoked.
