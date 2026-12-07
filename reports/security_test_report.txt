@@ -1,0 +1,28 @@
+NORDSTERN GMBH
+IAM SECURITY TEST REPORT
+
+Project: Identity and Access Management
+Test Area: RBAC and Account Status
+
+TEST 1: Authorized Access
+User: felix.wagner
+Group: IT_Security
+Expected: ACCESS GRANTED
+Result: PASS
+
+TEST 2: Inactive Account
+User: maria.becker
+Group: HR_Team
+Expected: ACCESS DENIED
+Result: PASS
+
+SECURITY CONTROLS:
+- Employee existence verification
+- Active account verification
+- Group membership verification
+
+OVERALL RESULT: PASS
+
+Note:
+This is a simulated IAM environment.
+No real system permissions are enforced.
